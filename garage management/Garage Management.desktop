@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Garage Management
+Comment=Garage Management Login & API App
+Exec="/home/md-nafiz-abdullah-jk/garage management/launch_app.sh"
+Icon=/home/md-nafiz-abdullah-jk/garage management/static/icon.png
+Terminal=false
+Categories=Development;Utility;Office;
+StartupNotify=true
+
